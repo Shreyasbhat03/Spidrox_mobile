@@ -1,0 +1,2 @@
+C:/Users/MUNIRAJA/New folder/spidrox project/fp/android/app/.cxx/Debug/3436286y/x86/CMakeFiles/edit_cache.dir
+C:/Users/MUNIRAJA/New folder/spidrox project/fp/android/app/.cxx/Debug/3436286y/x86/CMakeFiles/rebuild_cache.dir

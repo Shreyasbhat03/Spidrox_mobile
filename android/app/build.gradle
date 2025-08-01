@@ -1,0 +1,51 @@
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+
+// The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+apply plugin: 'dev.flutter.flutter-gradle-plugin'
+
+android {
+    namespace = "com.example.fp"
+    compileSdk = 34
+    ndkVersion = "25.1.8937393"
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
+    defaultConfig {
+        applicationId = "com.example.fp"
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+        multiDexEnabled true
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug // Add your signing config if needed
+        }
+    }
+
+    buildFeatures {
+        // Add any build features if necessary
+    }
+}
+
+dependencies {
+    // Add this line to enable core library desugaring
+    implementation 'androidx.core:core-ktx:1.6.0'
+   // Replace the deprecated support library
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:1.2.9' // Ensure this is the latest version
+}
+
+flutter {
+    source = "../.."
+}
+
